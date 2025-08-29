@@ -1,0 +1,5 @@
+Python is an amazing language.
+It is used for data science, AI, and automation.
+File handling is an essential skill.
+This example shows how to process text files.
+We will read, count words, and convert to uppercase.
